@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="100%" height="100%">
+  <defs>
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="certBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="16" fill="url(#certBg)"/>
+  <rect x="25" y="25" width="750" height="510" rx="12" fill="none" stroke="url(#certBorder)" stroke-width="2.5"/>
+  <rect x="35" y="35" width="730" height="490" rx="8" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="400" y="90" font-family="'Playfair Display', Georgia, serif" font-size="15" font-weight="700" fill="#2563EB" text-anchor="middle" letter-spacing="4">MCKINSEY &amp; COMPANY</text>
+  <text x="400" y="130" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="800" fill="#0F172A" text-anchor="middle">McKinsey Forward Program</text>
+  <line x1="280" y1="150" x2="520" y2="150" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="400" y="190" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">THIS ACKNOWLEDGES THAT</text>
+  <text x="400" y="240" font-family="'Playfair Display', Georgia, serif" font-size="36" font-weight="800" fill="#2563EB" text-anchor="middle">Disha A Jain</text>
+  <text x="400" y="280" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#334155" text-anchor="middle">has successfully completed all 10 core learning modules and the mandatory interactive webinar</text>
+  <text x="400" y="305" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="400" fill="#64748B" text-anchor="middle">focusing on structured problem-solving, digital fluency, adaptability, and corporate leadership.</text>
+
+  <rect x="240" y="345" width="320" height="44" rx="22" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="400" y="372" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">STATUS: COMPLETED · OFFICIAL COHORT</text>
+
+  <g transform="translate(400, 455)">
+    <circle cx="0" cy="0" r="38" fill="#F0FDF4" stroke="#059669" stroke-width="2.5"/>
+    <text x="0" y="5" font-family="'Playfair Display', serif" font-size="12" font-weight="800" fill="#059669" text-anchor="middle">FORWARD</text>
+  </g>
+</svg>

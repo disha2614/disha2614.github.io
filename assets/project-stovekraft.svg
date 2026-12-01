@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="stoveBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <linearGradient id="tagAmazon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9900"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="tagFlipkart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2874F0"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="tagMyntra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3F6C"/>
+      <stop offset="100%" stop-color="#BE185D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Card -->
+  <rect width="600" height="380" rx="16" fill="url(#stoveBg)"/>
+  <rect x="15" y="15" width="570" height="350" rx="12" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" opacity="0.8"/>
+
+  <!-- Top Pill -->
+  <g transform="translate(40, 30)">
+    <rect width="210" height="28" rx="14" fill="#F59E0B"/>
+    <text x="105" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0F172A" text-anchor="middle" letter-spacing="1">CORPORATE INTERNSHIP</text>
+  </g>
+
+  <!-- Duration badge -->
+  <g transform="translate(410, 30)">
+    <rect width="150" height="28" rx="14" fill="#312E81" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="75" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#C7D2FE" text-anchor="middle">STOVEKRAFT LIMITED</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="40" y="95" font-family="'Playfair Display', Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">E-commerce Marketplace Cataloguing</text>
+  <text x="40" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#FDE68A">589+ SKUs Master Dataset · Pigeon &amp; Stovekraft Brands · ASIN &amp; Tax Taxonomy</text>
+
+  <!-- Marketplace Badges Row -->
+  <g transform="translate(40, 142)">
+    <rect width="90" height="26" rx="6" fill="url(#tagAmazon)"/>
+    <text x="45" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Amazon</text>
+
+    <rect x="100" width="90" height="26" rx="6" fill="url(#tagFlipkart)"/>
+    <text x="145" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Flipkart</text>
+
+    <rect x="200" width="90" height="26" rx="6" fill="url(#tagMyntra)"/>
+    <text x="245" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Myntra</text>
+
+    <rect x="300" width="95" height="26" rx="6" fill="#8B5CF6"/>
+    <text x="347" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">POP Club</text>
+
+    <rect x="405" width="115" height="26" rx="6" fill="#059669"/>
+    <text x="462" y="18" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Direct D2C Web</text>
+  </g>
+
+  <!-- 3 Performance Metric Pillars -->
+  <g transform="translate(40, 185)">
+    <!-- Metric 1 -->
+    <rect width="165" height="135" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="18" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FBBF24">DATASET VOLUME</text>
+    <text x="18" y="70" font-family="'Playfair Display', Georgia, serif" font-size="32" font-weight="800" fill="#FFFFFF">589+</text>
+    <text x="18" y="94" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">Active Homeware &amp;</text>
+    <text x="18" y="112" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="400" fill="#94A3B8">Cookware SKUs Managed</text>
+
+    <!-- Metric 2 -->
+    <rect x="178" width="165" height="135" rx="10" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+    <text x="196" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#60A5FA">CATALOG INTEGRITY</text>
+    <text x="196" y="70" font-family="'Playfair Display', Georgia, serif" font-size="32" font-weight="800" fill="#FFFFFF">100%</text>
+    <text x="196" y="94" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">HSN Tax Compliance &amp;</text>
+    <text x="196" y="112" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="400" fill="#94A3B8">ASIN Variation Alignment</text>
+
+    <!-- Metric 3 -->
+    <rect x="355" width="165" height="135" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="373" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#34D399">CHANNELS</text>
+    <text x="373" y="70" font-family="'Playfair Display', Georgia, serif" font-size="32" font-weight="800" fill="#FFFFFF">5 Multi</text>
+    <text x="373" y="94" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">Omnichannel Portals</text>
+    <text x="373" y="112" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="400" fill="#94A3B8">Cross-Platform Sync</text>
+  </g>
+
+  <text x="40" y="355" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-style="italic" fill="#FDE68A">Corporate Operational Project · Stovekraft Limited (Pigeon &amp; Stovekraft Brands)</text>
+</svg>

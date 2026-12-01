@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="owlBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="owlBelly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <linearGradient id="bgOvalOwl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Aura -->
+  <ellipse cx="160" cy="140" rx="135" ry="120" fill="url(#bgOvalOwl)" />
+
+  <!-- Stars & Floating Insights -->
+  <path d="M 55 50 Q 55 62 67 62 Q 55 62 55 74 Q 55 62 43 62 Q 55 62 55 50 Z" fill="#6366F1"/>
+  <path d="M 270 65 Q 270 77 282 77 Q 270 77 270 89 Q 270 77 258 77 Q 270 77 270 65 Z" fill="#EC4899"/>
+  <circle cx="70" cy="190" r="4" fill="#10B981"/>
+  <circle cx="260" cy="170" r="5" fill="#F59E0B"/>
+
+  <!-- Perched Wooden Branch -->
+  <path d="M 50 230 Q 160 215 270 232 L 268 245 Q 160 228 50 242 Z" fill="#92400E" stroke="#78350F" stroke-width="2"/>
+
+  <!-- Owl Body -->
+  <ellipse cx="160" cy="150" rx="58" ry="68" fill="url(#owlBody)" stroke="#3730A3" stroke-width="3.5"/>
+  <!-- Belly -->
+  <ellipse cx="160" cy="165" rx="38" ry="46" fill="url(#owlBelly)" stroke="#3730A3" stroke-width="2"/>
+  <!-- Feather Texture Marks on Belly -->
+  <path d="M 148 150 Q 154 156 160 150 M 160 150 Q 166 156 172 150" stroke="#6366F1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 142 165 Q 148 171 154 165 M 166 165 Q 172 171 178 165" stroke="#6366F1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 150 180 Q 156 186 162 180 M 162 180 Q 168 186 174 180" stroke="#6366F1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Owl Ear Tufts -->
+  <polygon points="120,95 105,52 135,78" fill="url(#owlBody)" stroke="#3730A3" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="200,95 215,52 185,78" fill="url(#owlBody)" stroke="#3730A3" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Big Owl Eyes with Scholar Glasses -->
+  <!-- Left Eye Outer -->
+  <circle cx="132" cy="115" r="24" fill="#FFFFFF" stroke="#3730A3" stroke-width="3"/>
+  <!-- Right Eye Outer -->
+  <circle cx="188" cy="115" r="24" fill="#FFFFFF" stroke="#3730A3" stroke-width="3"/>
+
+  <!-- Pupils -->
+  <circle cx="135" cy="115" r="11" fill="#1E1B4B"/>
+  <circle cx="132" cy="111" r="3.5" fill="#FFFFFF"/>
+  <circle cx="185" cy="115" r="11" fill="#1E1B4B"/>
+  <circle cx="182" cy="111" r="3.5" fill="#FFFFFF"/>
+
+  <!-- Scholar Glasses (Golden Round Frames) -->
+  <circle cx="132" cy="115" r="26" fill="none" stroke="#F59E0B" stroke-width="3.5"/>
+  <circle cx="188" cy="115" r="26" fill="none" stroke="#F59E0B" stroke-width="3.5"/>
+  <path d="M 158 115 L 162 115" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Cute Yellow Beak -->
+  <polygon points="154,124 166,124 160,138" fill="#FBBF24" stroke="#D97706" stroke-width="2"/>
+
+  <!-- Wings -->
+  <!-- Left Wing -->
+  <path d="M 104 130 C 85 160 90 200 115 208 C 112 180 115 150 120 135 Z" fill="#4338CA" stroke="#3730A3" stroke-width="2.5"/>
+
+  <!-- Right Wing holding Magnifying Glass for Research -->
+  <path d="M 216 130 C 235 150 240 185 220 200 C 215 180 208 150 202 135 Z" fill="#4338CA" stroke="#3730A3" stroke-width="2.5"/>
+  
+  <!-- Magnifying Glass -->
+  <g transform="translate(230, 160) rotate(25)">
+    <!-- Handle -->
+    <rect x="-4" y="24" width="8" height="28" rx="3" fill="#D97706" stroke="#92400E" stroke-width="2"/>
+    <!-- Glass Rim -->
+    <circle cx="0" cy="0" r="24" fill="#A7F3D0" fill-opacity="0.5" stroke="#F59E0B" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8"/>
+    <!-- Cute Data Symbol inside glass -->
+    <text x="0" y="5" font-size="14" font-weight="900" font-family="sans-serif" fill="#047857" text-anchor="middle">📊</text>
+  </g>
+
+  <!-- Little Talons gripping branch -->
+  <ellipse cx="140" cy="222" rx="5" ry="7" fill="#F59E0B"/>
+  <ellipse cx="148" cy="223" rx="5" ry="7" fill="#F59E0B"/>
+  <ellipse cx="156" cy="222" rx="5" ry="7" fill="#F59E0B"/>
+
+  <ellipse cx="164" cy="222" rx="5" ry="7" fill="#F59E0B"/>
+  <ellipse cx="172" cy="223" rx="5" ry="7" fill="#F59E0B"/>
+  <ellipse cx="180" cy="222" rx="5" ry="7" fill="#F59E0B"/>
+</svg>

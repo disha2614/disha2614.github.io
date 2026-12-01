@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="100%" height="100%">
+  <rect width="800" height="560" rx="16" fill="#F8FAFC"/>
+  <rect x="25" y="25" width="750" height="510" rx="12" fill="none" stroke="#0284C7" stroke-width="2.5"/>
+  <rect x="35" y="35" width="730" height="490" rx="8" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="400" y="85" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="800" fill="#0284C7" text-anchor="middle" letter-spacing="3">SAP EMARSYS CUSTOMER ENGAGEMENT</text>
+  <text x="400" y="125" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="800" fill="#0F172A" text-anchor="middle">SAP Certified Implementation Consultant Badge Path</text>
+  <line x1="280" y1="145" x2="520" y2="145" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="400" y="180" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">AWARDED TO</text>
+  <text x="400" y="225" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="800" fill="#0284C7" text-anchor="middle">Disha A Jain</text>
+  <text x="400" y="265" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Completed Professional Learning Curriculum Modules:</text>
+
+  <g transform="translate(140, 290)">
+    <rect width="165" height="48" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="82" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">1. Getting Started</text>
+
+    <rect x="180" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="270" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">2. Omnichannel</text>
+    <text x="270" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" fill="#64748B" text-anchor="middle">Marketing Capabilities</text>
+
+    <rect x="375" width="160" height="48" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="455" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">3. Data Inputs &amp;</text>
+    <text x="455" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" fill="#64748B" text-anchor="middle">Integrations</text>
+  </g>
+
+  <g transform="translate(400, 420)">
+    <rect x="-145" width="290" height="40" rx="20" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+    <text x="0" y="25" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#0369A1" text-anchor="middle">SAP Learning Consultant Badge Track</text>
+  </g>
+</svg>

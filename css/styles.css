@@ -1,0 +1,366 @@
+/* ==========================================================================
+   DISHA A JAIN - VIBRANT, ATTRACTIVE DESIGN SYSTEM
+   Google Material You & Google Doodle Aesthetics
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Vibrant Google-Inspired Colors */
+  --color-google-blue: #2563EB;
+  --color-google-red: #EF4444;
+  --color-google-yellow: #F59E0B;
+  --color-google-green: #10B981;
+  --color-pink: #EC4899;
+  --color-purple: #7C3AED;
+
+  /* Backgrounds */
+  --bg-primary: #FFFFFF;
+  --bg-soft-blue: #F0F7FF;
+  --bg-soft-pink: #FDF2F8;
+  --bg-soft-yellow: #FEFCE8;
+  --bg-soft-green: #ECFDF5;
+  --bg-soft-purple: #FAF5FF;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(37, 99, 235, 0.05);
+  --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(15, 23, 42, 0.03);
+  --shadow-hover: 0 20px 35px rgba(37, 99, 235, 0.12), 0 8px 16px rgba(236, 72, 153, 0.08);
+  --shadow-glow-pink: 0 0 30px rgba(236, 72, 153, 0.25);
+  --shadow-glow-blue: 0 0 30px rgba(37, 99, 235, 0.25);
+}
+
+/* Base Setup */
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: #FAFAFA;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #0F172A;
+  background-color: #FAFAFA;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Typography Classes */
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Vibrant Gradient Headers */
+.gradient-text-rainbow {
+  background: linear-gradient(135deg, #2563EB 0%, #7C3AED 40%, #EC4899 80%, #F59E0B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.gradient-text-pink-orange {
+  background: linear-gradient(135deg, #EC4899 0%, #F97316 50%, #F59E0B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.gradient-text-blue-emerald {
+  background: linear-gradient(135deg, #2563EB 0%, #06B6D4 50%, #10B981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Aurora Mesh Background Blobs */
+.mesh-blob-1 {
+  position: absolute;
+  top: -100px;
+  right: -50px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.18) 0%, rgba(245, 158, 11, 0.12) 50%, transparent 70%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 0;
+  animation: floatOrb 12s ease-in-out infinite alternate;
+}
+
+.mesh-blob-2 {
+  position: absolute;
+  top: 300px;
+  left: -100px;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, rgba(16, 185, 129, 0.12) 50%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+  z-index: 0;
+  animation: floatOrb 15s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes floatOrb {
+  0% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(40px) scale(1.08); }
+  100% { transform: translateY(-30px) scale(0.95); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #3B82F6, #EC4899);
+  border-radius: 6px;
+}
+
+/* Attractive Card Styling with Glowing Hover */
+.attractive-card {
+  background: #FFFFFF;
+  border: 1.5px solid #F1F5F9;
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.attractive-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #2563EB, #EC4899, #F59E0B, #10B981);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.attractive-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: #E0E7FF;
+}
+
+.attractive-card:hover::before {
+  opacity: 1;
+}
+
+/* Vibrant Button Styles */
+.btn-vibrant-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #2563EB 0%, #7C3AED 50%, #EC4899 100%);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 9999px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 18px rgba(37, 99, 235, 0.3);
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-vibrant-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(236, 72, 153, 0.4);
+}
+
+.btn-vibrant-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 9999px;
+  border: 2px solid #E2E8F0;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.btn-vibrant-secondary:hover {
+  border-color: #2563EB;
+  color: #2563EB;
+  background: #F8FAFC;
+  transform: translateY(-2px);
+}
+
+/* Cheerful Animal Badge */
+.badge-doodle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.badge-blue { background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; }
+.badge-pink { background: #FDF2F8; color: #BE185D; border: 1px solid #FBCFE8; }
+.badge-yellow { background: #FEFCE8; color: #B45309; border: 1px solid #FDE68A; }
+.badge-green { background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; }
+.badge-purple { background: #FAF5FF; color: #6D28D9; border: 1px solid #DDD6FE; }
+
+/* Interactive Pet Floating Hearts Animation */
+.pet-heart-particle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  font-size: 24px;
+  animation: floatUpFade 1.2s forwards cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes floatUpFade {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(0.6) rotate(0deg);
+  }
+  50% {
+    transform: translate(var(--x-offset, 15px), -50px) scale(1.2) rotate(15deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x-offset, 25px), -100px) scale(1.4) rotate(-10deg);
+  }
+}
+
+/* Animal Doodle Hover Wiggle */
+.doodle-bounce {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.doodle-bounce:hover {
+  transform: scale(1.06) rotate(3deg);
+}
+
+/* Modals */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-container {
+  background: #FFFFFF;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 860px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 25px 60px -15px rgba(15, 23, 42, 0.35);
+  transform: translateY(20px) scale(0.97);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 2px solid #E2E8F0;
+}
+
+.modal-overlay.active .modal-container {
+  transform: translateY(0) scale(1);
+}
+
+/* Toast Notification */
+#toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.toast {
+  pointer-events: auto;
+  background: #FFFFFF;
+  color: #0F172A;
+  padding: 14px 20px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transform: translateY(20px);
+  opacity: 0;
+  animation: toastIn 0.3s forwards, toastOut 0.3s forwards 3.7s;
+  border-left: 5px solid #EC4899;
+  border: 1px solid #E2E8F0;
+  border-left-width: 5px;
+}
+
+@keyframes toastIn {
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes toastOut {
+  to { transform: translateY(10px); opacity: 0; }
+}
+
+/* Filter tab buttons */
+.tab-btn {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.55rem 1.25rem;
+  border-radius: 9999px;
+  border: 2px solid #E2E8F0;
+  background: #FFFFFF;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  border-color: #2563EB;
+  color: #2563EB;
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, #2563EB, #7C3AED);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}

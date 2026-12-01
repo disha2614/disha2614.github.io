@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#022C22"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06D6A0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="16" fill="url(#cfBg)"/>
+  <rect x="15" y="15" width="570" height="350" rx="12" fill="none" stroke="url(#emeraldGrad)" stroke-width="2" opacity="0.6"/>
+
+  <!-- Top Pill -->
+  <g transform="translate(40, 30)">
+    <rect width="210" height="28" rx="14" fill="#059669"/>
+    <text x="105" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">ACADEMIC RESEARCH</text>
+  </g>
+
+  <g transform="translate(430, 30)">
+    <rect width="130" height="28" rx="14" fill="#065F46" stroke="#34D399" stroke-width="1.2"/>
+    <text x="65" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#6EE7B7" text-anchor="middle">● ONGOING STUDY</text>
+  </g>
+
+  <text x="40" y="95" font-family="'Playfair Display', Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">From Second-Hand to Second Choice No More</text>
+  <text x="40" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#A7F3D0">Understanding Thrifting and Resale in India's Circular Fashion Landscape</text>
+
+  <!-- Cycle diagram -->
+  <g transform="translate(130, 235)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <circle cx="0" cy="-60" r="9" fill="#34D399"/>
+    <circle cx="60" cy="0" r="9" fill="#34D399"/>
+    <circle cx="0" cy="60" r="9" fill="#34D399"/>
+    <circle cx="-60" cy="0" r="9" fill="#34D399"/>
+    <text x="0" y="-6" font-family="'Playfair Display', Georgia, serif" font-size="16" font-weight="800" fill="#ECFDF5" text-anchor="middle">Circular</text>
+    <text x="0" y="16" font-family="'Playfair Display', Georgia, serif" font-size="15" font-weight="800" fill="#34D399" text-anchor="middle">Fashion</text>
+  </g>
+
+  <!-- Key Pillars -->
+  <g transform="translate(240, 150)">
+    <rect width="320" height="50" rx="8" fill="#065F46" stroke="#047857" stroke-width="1"/>
+    <text x="16" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">Consumer Perceptions &amp; Stigma Reduction</text>
+    <text x="16" y="40" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="400" fill="#D1FAE5">Shift towards sustainable lifestyle and Gen-Z thrift adoption</text>
+
+    <rect y="60" width="320" height="50" rx="8" fill="#065F46" stroke="#047857" stroke-width="1"/>
+    <text x="16" y="84" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">Resale Business Models &amp; Economics</text>
+    <text x="16" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="400" fill="#D1FAE5">Pricing, margins, verification, and digital social platforms</text>
+
+    <rect y="120" width="320" height="50" rx="8" fill="#065F46" stroke="#047857" stroke-width="1"/>
+    <text x="16" y="144" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">Marketing Analytics &amp; Empirical Surveys</text>
+    <text x="16" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="400" fill="#D1FAE5">Consumer buying intent, repeat frequency &amp; price elasticity</text>
+  </g>
+
+  <text x="40" y="355" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-style="italic" fill="#6EE7B7">Academic Research Project · Ongoing MBA Study (Primary &amp; Secondary Empirical Research)</text>
+</svg>

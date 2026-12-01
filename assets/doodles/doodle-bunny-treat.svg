@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bunnyFur" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="carrotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Green Meadow Aura -->
+  <ellipse cx="160" cy="140" rx="135" ry="120" fill="#ECFDF5"/>
+
+  <!-- Sparkles -->
+  <path d="M 60 55 Q 60 67 72 67 Q 60 67 60 79 Q 60 67 48 67 Q 60 67 60 55 Z" fill="#10B981"/>
+  <circle cx="270" cy="70" r="5" fill="#F59E0B"/>
+  <circle cx="45" cy="180" r="4" fill="#EC4899"/>
+
+  <!-- Long Bunny Ears -->
+  <!-- Left Ear -->
+  <ellipse cx="130" cy="70" rx="16" ry="50" transform="rotate(-15 130 70)" fill="url(#bunnyFur)" stroke="#475569" stroke-width="3"/>
+  <ellipse cx="130" cy="70" rx="9" ry="38" transform="rotate(-15 130 70)" fill="#FCE7F3"/>
+  <!-- Right Ear (Slightly Bent/Perky) -->
+  <ellipse cx="190" cy="70" rx="16" ry="50" transform="rotate(15 190 70)" fill="url(#bunnyFur)" stroke="#475569" stroke-width="3"/>
+  <ellipse cx="190" cy="70" rx="9" ry="38" transform="rotate(15 190 70)" fill="#FCE7F3"/>
+
+  <!-- Fluffy Bunny Body -->
+  <ellipse cx="160" cy="175" rx="58" ry="50" fill="url(#bunnyFur)" stroke="#475569" stroke-width="3.5"/>
+  <ellipse cx="160" cy="185" rx="35" ry="30" fill="#FFFFFF"/>
+
+  <!-- Fluffy Round Tail -->
+  <circle cx="95" cy="195" r="16" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Bunny Head -->
+  <circle cx="160" cy="120" r="44" fill="url(#bunnyFur)" stroke="#475569" stroke-width="3.5"/>
+
+  <!-- Sweet Eyes -->
+  <ellipse cx="142" cy="115" rx="6" ry="8" fill="#1E1B4B"/>
+  <ellipse cx="178" cy="115" rx="6" ry="8" fill="#1E1B4B"/>
+  <circle cx="140" cy="113" r="2.2" fill="#FFFFFF"/>
+  <circle cx="176" cy="113" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Pink Nose & Cheeks -->
+  <polygon points="156,125 164,125 160,129" fill="#F43F5E"/>
+  <path d="M 160 129 L 160 133 M 154 133 Q 160 137 160 133 Q 160 137 166 133" stroke="#475569" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <circle cx="128" cy="126" r="7" fill="#FDA4AF" opacity="0.6"/>
+  <circle cx="192" cy="126" r="7" fill="#FDA4AF" opacity="0.6"/>
+
+  <!-- Big Delicious Crunchy Carrot in Paws -->
+  <g transform="translate(160, 165) rotate(-25)">
+    <!-- Carrot Greens -->
+    <path d="M -5 -25 Q -15 -45 -30 -35 Q -10 -25 0 -15" fill="#10B981" stroke="#047857" stroke-width="2"/>
+    <path d="M 0 -22 Q 5 -45 -5 -40 Q -2 -25 5 -15" fill="#34D399" stroke="#047857" stroke-width="2"/>
+    <!-- Carrot Body -->
+    <polygon points="-12,-15 12,-15 0,45" fill="url(#carrotGrad)" stroke="#C2410C" stroke-width="2.5" stroke-linejoin="round"/>
+    <line x1="-7" y1="-2" x2="3" y2="-2" stroke="#EA580C" stroke-width="2"/>
+    <line x1="-4" y1="12" x2="5" y2="12" stroke="#EA580C" stroke-width="2"/>
+    <line x1="-2" y1="26" x2="4" y2="26" stroke="#EA580C" stroke-width="2"/>
+  </g>
+
+  <!-- Paws Holding Carrot -->
+  <ellipse cx="140" cy="165" rx="11" ry="9" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+  <ellipse cx="180" cy="165" rx="11" ry="9" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Bottom Paws -->
+  <ellipse cx="130" cy="218" rx="18" ry="12" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+  <ellipse cx="190" cy="218" rx="18" ry="12" fill="#FFFFFF" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Floating Heart from feeding -->
+  <g transform="translate(205, 30)">
+    <rect width="105" height="32" rx="16" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <text x="52" y="20" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#10B981" text-anchor="middle">Crunch! Yummy 🥕</text>
+  </g>
+</svg>

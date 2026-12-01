@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disha A Jain - Professional Resume (ATS-Friendly)</title>
+  <style>
+    /* ATS-Optimized Professional Resume Stylesheet */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 14mm 12mm 14mm;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.38;
+      color: #0F172A;
+      background: #FFFFFF;
+      padding: 20px 26px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    /* Action Bar (screen only) */
+    .screen-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(135deg, #2563EB, #7C3AED, #EC4899);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
+    }
+    .screen-actions button, .screen-actions a {
+      background: #FFFFFF;
+      color: #1E293B;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .screen-actions a.secondary {
+      background: rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+    }
+    .screen-actions button:hover, .screen-actions a:hover {
+      opacity: 0.95;
+      transform: translateY(-1px);
+    }
+
+    /* Resume Structure */
+    header {
+      text-align: center;
+      border-bottom: 2.5px solid #2563EB;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 20pt;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #0F172A;
+      margin-bottom: 2px;
+      text-transform: uppercase;
+    }
+    .title-subtitle {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #2563EB;
+      margin-bottom: 4px;
+    }
+    .contact-info {
+      font-size: 9pt;
+      color: #475569;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .contact-info a {
+      color: #2563EB;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: 10.5pt;
+      font-weight: 800;
+      color: #1E3A8A;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1.5px solid #93C5FD;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+    
+    .entry {
+      margin-bottom: 6px;
+    }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 700;
+      color: #0F172A;
+    }
+    .entry-subhead {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9pt;
+      color: #475569;
+      margin-bottom: 3px;
+    }
+    .entry-subhead .role {
+      font-weight: 600;
+      color: #2563EB;
+    }
+
+    ul {
+      margin-left: 18px;
+      margin-top: 2px;
+    }
+    li {
+      margin-bottom: 2px;
+      color: #334155;
+    }
+
+    .summary-text {
+      font-size: 9.2pt;
+      text-align: justify;
+      color: #1F2937;
+      line-height: 1.4;
+    }
+
+    /* Skills Grid */
+    .skills-block {
+      font-size: 9pt;
+      line-height: 1.4;
+    }
+    .skills-row {
+      margin-bottom: 3px;
+    }
+    .skills-row strong {
+      color: #0F172A;
+      display: inline-block;
+      min-width: 160px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+      .screen-actions {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen Action Bar -->
+  <div class="screen-actions">
+    <div>
+      <span style="font-size: 14px; font-weight: 800;">Disha A Jain — Executive Resume</span>
+      <span style="opacity: 0.8; font-size: 12px; margin-left: 8px;">(Single-Page ATS-Optimized Corporate Format)</span>
+    </div>
+    <div style="display: flex; gap: 10px;">
+      <a href="../index.html" class="secondary">← Back to Portfolio</a>
+      <button onclick="window.print()">🖨️ Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <header>
+    <h1>DISHA A JAIN</h1>
+    <div class="title-subtitle">MBA Candidate | Dual Specialization: Finance &amp; Marketing</div>
+    <div class="contact-info">
+      <span>📍 Bengaluru, Karnataka, India</span>
+      <span>•</span>
+      <span>✉️ <a href="mailto:jaindisha878@gmail.com">jaindisha878@gmail.com</a></span>
+      <span>•</span>
+      <span>💼 <a href="https://www.linkedin.com/in/dishaajain2601/" target="_blank">linkedin.com/in/dishaajain2601</a></span>
+    </div>
+  </header>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <section>
+    <div class="section-title">Professional Summary</div>
+    <p class="summary-text">
+      Academically distinguished MBA Candidate (Dual Specialization in Finance &amp; Marketing) at R.N.S. Institute of Technology with an academic achievement of <strong>96.7% (MBA Branch Topper – Semesters I &amp; II)</strong>. Demonstrates practical corporate exposure in high-volume e-commerce marketplace operations managing an Excel master dataset of <strong>589+ SKUs</strong> across <strong>Amazon, Flipkart, Myntra, POP Club</strong>, and company web storefronts at Stovekraft Limited. Combines disciplined financial acumen with strategic consumer marketing perspective, analytical rigor, and proven campus leadership as President of the Finance Club. First career preference lies in <strong>Marketing</strong>, with deep interest in relationship management, marketing analytics, brand strategy, and business growth.
+    </p>
+  </section>
+
+  <!-- EDUCATION & ACADEMIC EXCELLENCE -->
+  <section>
+    <div class="section-title">Education &amp; Academic Honors</div>
+    
+    <div class="entry">
+      <div class="entry-header">
+        <span>R.N.S. Institute of Technology, Bengaluru</span>
+        <span>Expected Graduation: 2027</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">Master of Business Administration (MBA) – Finance &amp; Marketing</span>
+        <span class="date">Score: 96.7% (Semester II)</span>
+      </div>
+      <ul>
+        <li><strong>MBA Branch Topper:</strong> Highest academic performance across the cohort in both first and second semesters.</li>
+        <li>Core Focus: Financial Management, Marketing Strategy, Consumer Behaviour, Investment Analysis, Business Analytics.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span>Ranjeetmal Gandhi Institute of Technology (Davangere University)</span>
+        <span>Graduated 2025</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">Bachelor of Business Administration (BBA)</span>
+        <span class="date">Score: 96.0%</span>
+      </div>
+      <ul>
+        <li>Three-year management degree with core distinction in business accounting, marketing, and quantitative techniques.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span>Ranjeetmal Gandhi Institute of Commerce and Management</span>
+        <span>2022</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">Pre-University Course (Class XII) – Commerce</span>
+        <span class="date">Score: 98.0% | District Second Rank</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span>Jain Public School (CBSE)</span>
+        <span>2020</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">Secondary School Examination (Class X)</span>
+        <span class="date">Score: 87.4%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section>
+    <div class="section-title">Professional Experience</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span>Stovekraft Limited – Bengaluru, Karnataka</span>
+        <span>10 Aug 2026 – 05 Sep 2026</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">E-commerce / Product Cataloguing Intern</span>
+        <span class="date">Corporate Internship</span>
+      </div>
+      <ul>
+        <li>Worked with an extensive master Excel dataset containing approximately <strong>589 products/SKUs</strong> across Stovekraft and Pigeon brand homeware portfolios.</li>
+        <li>Executed multi-marketplace cataloguing operations across <strong>Amazon, Flipkart, Myntra, POP Club</strong>, and the company official direct-to-consumer web store.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP & CAMPUS INVOLVEMENT -->
+  <section>
+    <div class="section-title">Leadership &amp; Campus Governance</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span>Finance Club – SAMVIT (RNSIT)</span>
+        <span>Current</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">President</span>
+        <span class="date">Leadership Milestone</span>
+      </div>
+      <ul>
+        <li>Direct club operations, plan student engagement programs, and organize practical finance workshops, valuation sessions, and guest lectures.</li>
+        <li>Promote financial literacy, market analysis discussions, and cross-cohort collaborative learning across MBA students.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span>Marketing Club (RNSIT)</span>
+        <span>Current</span>
+      </div>
+      <div class="entry-subhead">
+        <span class="role">Events Coordinator</span>
+        <span class="date">Leadership Milestone</span>
+      </div>
+      <ul>
+        <li>Plan and coordinate creative marketing simulations, brand strategy challenges, and cross-batch inter-cohort events.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS & COMPETENCIES -->
+  <section>
+    <div class="section-title">Skills &amp; Technical Competencies</div>
+    <div class="skills-block">
+      <div class="skills-row">
+        <strong>Business &amp; Leadership:</strong>
+        Communication, Leadership, Teamwork, Analytical Thinking, Problem-Solving, Presentation Skills, Time Management, Relationship Building.
+      </div>
+      <div class="skills-row">
+        <strong>Marketing Competencies:</strong>
+        Consumer Behaviour, Marketing Strategy, Market Research, Sales &amp; Business Development, Digital Marketing Fundamentals, E-commerce Operations.
+      </div>
+      <div class="skills-row">
+        <strong>Finance Competencies:</strong>
+        Financial Management, Financial Statement Understanding, Financial Markets, Investment Fundamentals, Research &amp; Analysis, Credit Analysis Fundamentals.
+      </div>
+      <div class="skills-row">
+        <strong>Technical Tools:</strong>
+        Microsoft Excel (VLOOKUP, HLOOKUP, XLOOKUP, Pivot Tables, Charts, Basic Formulas, Cross-Sheet Lookups), Power BI (Beginner: Data Import &amp; Basic Visualization Learning), SAP Emarsys, WordPress Fundamentals.
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS & PROFESSIONAL DEVELOPMENT -->
+  <section>
+    <div class="section-title">Certifications &amp; Executive Credentials</div>
+    <ul>
+      <li><strong>McKinsey Forward Program:</strong> Completed all 10 learning modules and mandatory interactive webinar on problem-solving and leadership.</li>
+      <li><strong>SAP Emarsys Learning:</strong> Completed Getting Started, Omnichannel Marketing, Data Inputs &amp; Integrations; earned Implementation Consultant badge.</li>
+      <li><strong>SAP Learning Hub:</strong> Grade A academic course distinction.</li>
+      <li><strong>NISM Series XV – Research Analyst:</strong> Ongoing preparation / certification track.</li>
+      <li><strong>Grant Thornton – Generative AI in Finance:</strong> Active learning participant (Ongoing).</li>
+      <li><strong>Niva Bupa:</strong> Completed 10-hour executive learning program covering Finance, Insurance, Underwriting, and Risk.</li>
+    </ul>
+  </section>
+
+</body>
+</html>

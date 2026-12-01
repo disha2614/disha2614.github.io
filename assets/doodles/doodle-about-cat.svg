@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="catFur" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="catBelly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+    <linearGradient id="bookGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="bookGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Pinkish Aura -->
+  <ellipse cx="160" cy="145" rx="135" ry="120" fill="#FDF2F8"/>
+
+  <!-- Floating Hearts & Sparkles -->
+  <path d="M 60 55 Q 60 67 72 67 Q 60 67 60 79 Q 60 67 48 67 Q 60 67 60 55 Z" fill="#EC4899"/>
+  <!-- Mini Floating Heart -->
+  <path d="M 245 45 C 240 38 230 40 230 50 C 230 62 245 72 245 72 C 245 72 260 62 260 50 C 260 40 250 38 245 45 Z" fill="#F43F5E"/>
+  <circle cx="50" cy="180" r="4" fill="#F59E0B"/>
+  <circle cx="270" cy="170" r="5" fill="#8B5CF6"/>
+
+  <!-- Stack of Finance & Marketing Textbooks the Cat is Sitting On / Beside -->
+  <g transform="translate(35, 215)">
+    <!-- Bottom Book (Blue - Marketing Analytics) -->
+    <rect width="250" height="22" rx="4" fill="url(#bookGrad1)" stroke="#0F172A" stroke-width="2.5"/>
+    <rect x="230" y="2" width="18" height="18" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+    <text x="35" y="15" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" letter-spacing="1">MARKETING STRATEGY &amp; CONSUMER PSYCHOLOGY</text>
+
+    <!-- Top Book (Green - Corporate Finance) -->
+    <rect x="25" y="-18" width="220" height="20" rx="4" fill="url(#bookGrad2)" stroke="#0F172A" stroke-width="2.5"/>
+    <rect x="225" y="-16" width="16" height="16" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+    <text x="50" y="-5" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" letter-spacing="1">FINANCIAL VALUATION &amp; M&amp;A</text>
+  </g>
+
+  <!-- Curled Cat Tail Wrapping Gently -->
+  <path d="M 100 195 C 60 195 45 155 70 140 C 85 130 95 150 90 170" stroke="url(#catFur)" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M 100 195 C 60 195 45 155 70 140 C 85 130 95 150 90 170" stroke="#9A3412" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Cat Body -->
+  <ellipse cx="160" cy="160" rx="55" ry="50" fill="url(#catFur)" stroke="#9A3412" stroke-width="3.5"/>
+  <ellipse cx="160" cy="170" rx="34" ry="32" fill="url(#catBelly)"/>
+
+  <!-- Tabby Stripes on Back -->
+  <path d="M 130 140 Q 140 146 150 142" stroke="#9A3412" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 170 142 Q 180 146 190 140" stroke="#9A3412" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- Pointy Ears with Pink Insides -->
+  <polygon points="120,95 105,45 140,75" fill="url(#catFur)" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="118,90 110,55 135,76" fill="#FDA4AF"/>
+  <polygon points="200,95 215,45 180,75" fill="url(#catFur)" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="198,90 206,55 185,76" fill="#FDA4AF"/>
+
+  <!-- Cat Head -->
+  <circle cx="160" cy="105" r="46" fill="url(#catFur)" stroke="#9A3412" stroke-width="3.5"/>
+
+  <!-- Tabby Head Stripes -->
+  <path d="M 160 62 L 160 76 M 150 66 L 153 78 M 170 66 L 167 78" stroke="#9A3412" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Curious Emerald Eyes -->
+  <ellipse cx="142" cy="102" rx="8" ry="10" fill="#10B981" stroke="#065F46" stroke-width="2"/>
+  <ellipse cx="178" cy="102" rx="8" ry="10" fill="#10B981" stroke="#065F46" stroke-width="2"/>
+  <!-- Slit/Round Pupils -->
+  <ellipse cx="142" cy="102" rx="4" ry="8" fill="#0F172A"/>
+  <ellipse cx="178" cy="102" rx="4" ry="8" fill="#0F172A"/>
+  <!-- Eye Sparkles -->
+  <circle cx="140" cy="98" r="2.5" fill="#FFFFFF"/>
+  <circle cx="176" cy="98" r="2.5" fill="#FFFFFF"/>
+
+  <!-- Nose & Mouth -->
+  <polygon points="156,114 164,114 160,119" fill="#F43F5E"/>
+  <path d="M 160 119 L 160 124 M 153 124 Q 160 129 160 124 Q 160 129 167 124" stroke="#9A3412" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Whiskers -->
+  <line x1="126" y1="116" x2="95" y2="112" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+  <line x1="126" y1="122" x2="92" y2="124" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+  <line x1="194" y1="116" x2="225" y2="112" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+  <line x1="194" y1="122" x2="228" y2="124" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Cute Front Paws Resting on Books -->
+  <ellipse cx="144" cy="195" rx="14" ry="10" fill="#FFF7ED" stroke="#9A3412" stroke-width="2.5"/>
+  <ellipse cx="176" cy="195" rx="14" ry="10" fill="#FFF7ED" stroke="#9A3412" stroke-width="2.5"/>
+
+  <!-- Purr Speech Bubble -->
+  <g transform="translate(195, 25)">
+    <rect width="105" height="32" rx="16" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <text x="52" y="20" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#DB2777" text-anchor="middle">Purr... Hello! ✨</text>
+  </g>
+</svg>

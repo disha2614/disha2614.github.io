@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bnplBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E1065"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="16" fill="url(#bnplBg)"/>
+  <rect x="15" y="15" width="570" height="350" rx="12" fill="none" stroke="url(#purpleGrad)" stroke-width="2" opacity="0.6"/>
+
+  <g transform="translate(40, 30)">
+    <rect width="210" height="28" rx="14" fill="#7C3AED"/>
+    <text x="105" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">FINTECH RESEARCH</text>
+  </g>
+
+  <g transform="translate(415, 30)">
+    <rect width="145" height="28" rx="14" fill="#581C87" stroke="#C084FC" stroke-width="1.2"/>
+    <text x="72" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#E9D5FF" text-anchor="middle">● WORK IN PROGRESS</text>
+  </g>
+
+  <text x="40" y="95" font-family="'Playfair Display', Georgia, serif" font-size="24" font-weight="700" fill="#FFFFFF">Buy Now Pay Later (BNPL) in India</text>
+  <text x="40" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#D8B4FE">Consumer Behavior, Financial Decision-Making &amp; Digital Credit Diffusion</text>
+
+  <!-- Flow Comparison Cards -->
+  <g transform="translate(40, 150)">
+    <rect width="250" height="175" rx="10" fill="#1E1B4B" stroke="#6D28D9" stroke-width="1.2"/>
+    <text x="20" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#C084FC">BEHAVIORAL DRIVERS</text>
+    <circle cx="28" cy="65" r="4" fill="#A855F7"/>
+    <text x="42" y="69" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#EDE9FE">Instant Gratification &amp; Cart Conversion</text>
+    <circle cx="28" cy="100" r="4" fill="#A855F7"/>
+    <text x="42" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#EDE9FE">Pain-of-Paying Decoupling Effect</text>
+    <circle cx="28" cy="135" r="4" fill="#A855F7"/>
+    <text x="42" y="139" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#EDE9FE">Youth Financial Inclusion Dynamics</text>
+  </g>
+
+  <g transform="translate(310, 150)">
+    <rect width="250" height="175" rx="10" fill="#1E1B4B" stroke="#DB2777" stroke-width="1.2"/>
+    <text x="20" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#F472B6">FINANCIAL RISK PERCEPTION</text>
+    <circle cx="28" cy="65" r="4" fill="#EC4899"/>
+    <text x="42" y="69" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#FCE7F3">Impulse Buying Propensity Index</text>
+    <circle cx="28" cy="100" r="4" fill="#EC4899"/>
+    <text x="42" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#FCE7F3">Late-Fee Transparency &amp; Literacy</text>
+    <circle cx="28" cy="135" r="4" fill="#EC4899"/>
+    <text x="42" y="139" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#FCE7F3">Repayment Disciplines &amp; Habits</text>
+  </g>
+
+  <text x="40" y="355" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-style="italic" fill="#C084FC">Academic Research Investigation · Behavioral Finance &amp; Marketing Analytics</text>
+</svg>

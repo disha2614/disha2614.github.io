@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="foxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="bgOvalFox" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Aura -->
+  <ellipse cx="160" cy="140" rx="135" ry="120" fill="url(#bgOvalFox)" />
+  
+  <!-- Sparkles -->
+  <path d="M 60 60 Q 60 72 72 72 Q 60 72 60 84 Q 60 72 48 72 Q 60 72 60 60 Z" fill="#F59E0B"/>
+  <path d="M 260 50 Q 260 62 272 62 Q 260 62 260 74 Q 260 62 248 62 Q 260 62 260 50 Z" fill="#EC4899"/>
+  <circle cx="280" cy="180" r="4" fill="#10B981"/>
+  <circle cx="45" cy="170" r="5" fill="#3B82F6"/>
+
+  <!-- Big Bushy Fox Tail with White Tip -->
+  <g transform="translate(160, 140)">
+    <path d="M 50 40 C 110 50 140 -20 110 -60 C 85 -90 60 -40 50 -10 Z" fill="url(#foxGrad)" stroke="#C2410C" stroke-width="3"/>
+    <!-- White Tail Tip -->
+    <path d="M 110 -60 C 95 -75 80 -60 75 -40 C 90 -45 105 -50 110 -60 Z" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+  </g>
+
+  <!-- Fox Body -->
+  <ellipse cx="150" cy="175" rx="52" ry="46" fill="url(#foxGrad)" stroke="#C2410C" stroke-width="3.5"/>
+  <ellipse cx="150" cy="185" rx="30" ry="26" fill="#FFF7ED"/>
+
+  <!-- Fox Head -->
+  <g transform="translate(150, 105)">
+    <!-- Big Fox Ears -->
+    <polygon points="-38,-25 -52,-80 -12,-48" fill="url(#foxGrad)" stroke="#C2410C" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="-36,-32 -46,-70 -18,-50" fill="#1E293B"/>
+    <polygon points="38,-25 52,-80 12,-48" fill="url(#foxGrad)" stroke="#C2410C" stroke-width="3.5" stroke-linejoin="round"/>
+    <polygon points="36,-32 46,-70 18,-50" fill="#1E293B"/>
+
+    <!-- Head Shape -->
+    <path d="M -46 -15 C -46 25 0 52 0 52 C 0 52 46 25 46 -15 C 46 -45 -46 -45 -46 -15 Z" fill="url(#foxGrad)" stroke="#C2410C" stroke-width="3.5"/>
+
+    <!-- White Cheeks -->
+    <path d="M -45 -10 C -45 20 -15 35 0 45 C 15 35 45 20 45 -10 C 25 15 0 18 0 18 C 0 18 -25 15 -45 -10 Z" fill="#FFFFFF"/>
+
+    <!-- Cute Eyes (Clever & Cheerful) -->
+    <ellipse cx="-20" cy="-6" rx="6" ry="8" fill="#1E293B"/>
+    <circle cx="-22" cy="-9" r="2.5" fill="#FFFFFF"/>
+    <ellipse cx="20" cy="-6" rx="6" ry="8" fill="#1E293B"/>
+    <circle cx="18" cy="-9" r="2.5" fill="#FFFFFF"/>
+
+    <!-- Black Nose Tip -->
+    <ellipse cx="0" cy="42" rx="6" ry="4.5" fill="#1E293B"/>
+    <!-- Whiskers -->
+    <path d="M -22 30 L -42 28 M -22 34 L -44 38 M 22 30 L 42 28 M 22 34 L 44 38" stroke="#9A3412" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Paws holding E-commerce Shopping Bag & Megaphone -->
+  <!-- Left Paw holding Megaphone -->
+  <g transform="translate(95, 175) rotate(-15)">
+    <!-- Megaphone -->
+    <polygon points="0,-12 35,-24 35,4 0,-4" fill="#FBBF24" stroke="#D97706" stroke-width="2.5"/>
+    <ellipse cx="35" cy="-10" rx="4" ry="14" fill="#F59E0B" stroke="#D97706" stroke-width="2"/>
+    <rect x="-10" y="-10" width="10" height="6" rx="2" fill="#EF4444"/>
+    <!-- Sound Waves -->
+    <path d="M 44 -20 C 52 -10 52 -2 44 4" stroke="#EF4444" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M 50 -26 C 62 -12 62 4 50 12" stroke="#F59E0B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Paw -->
+    <circle cx="8" cy="-4" r="11" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right Paw holding Shopping Bag with "589 SKUs" badge -->
+  <g transform="translate(195, 180)">
+    <!-- Shopping Bag Handle -->
+    <path d="M 12 0 C 12 -14 32 -14 32 0" fill="none" stroke="#1D4ED8" stroke-width="2.5"/>
+    <!-- Shopping Bag -->
+    <rect x="5" y="0" width="34" height="42" rx="4" fill="url(#bagGrad)" stroke="#1D4ED8" stroke-width="2"/>
+    <!-- Cart / SKU Icon on Bag -->
+    <circle cx="22" cy="18" r="8" fill="#FFFFFF" opacity="0.9"/>
+    <text x="22" y="21" font-size="8" font-family="sans-serif" font-weight="900" fill="#2563EB" text-anchor="middle">589</text>
+    <text x="22" y="32" font-size="6" font-family="sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">SKUs</text>
+    <!-- Paw holding handle -->
+    <circle cx="10" cy="-2" r="10" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5"/>
+  </g>
+</svg>

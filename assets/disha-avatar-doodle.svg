@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FCE7F3"/>
+    </linearGradient>
+    <linearGradient id="blazerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="blouseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FED7AA"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Editorial Geometric Backdrop -->
+  <rect width="360" height="420" rx="32" fill="url(#avatarBg)"/>
+  <rect x="10" y="10" width="340" height="400" rx="26" fill="none" stroke="#0F172A" stroke-width="3"/>
+
+  <!-- Playful Doodle Accents in Background -->
+  <!-- Sparkles -->
+  <path d="M 40 40 Q 40 54 54 54 Q 40 54 40 68 Q 40 54 26 54 Q 40 54 40 40 Z" fill="#F59E0B"/>
+  <path d="M 315 70 Q 315 84 329 84 Q 315 84 315 98 Q 315 84 301 84 Q 315 84 315 70 Z" fill="#EC4899"/>
+  <!-- Mini Paw Print in Corner -->
+  <g transform="translate(45, 345)" fill="#EC4899">
+    <ellipse cx="0" cy="0" rx="10" ry="8"/>
+    <circle cx="-9" cy="-10" r="3.5"/>
+    <circle cx="-3" cy="-14" r="3.8"/>
+    <circle cx="5" cy="-13" r="3.8"/>
+    <circle cx="11" cy="-8" r="3.5"/>
+  </g>
+  <!-- Mini Growth Graph Sparkle -->
+  <g transform="translate(290, 345)">
+    <circle cx="0" cy="0" r="16" fill="#10B981" stroke="#065F46" stroke-width="2"/>
+    <path d="M -8 5 L -2 0 L 3 3 L 8 -5 M 8 -5 L 3 -5 M 8 -5 L 8 -1" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- Long Silky Dark Hair (Behind) -->
+  <path d="M 115 150 C 95 190 90 280 100 310 C 120 315 130 260 130 220 Z" fill="url(#hairGrad)"/>
+  <path d="M 245 150 C 265 190 270 280 260 310 C 240 315 230 260 230 220 Z" fill="url(#hairGrad)"/>
+
+  <!-- Shoulders & Corporate Blazer -->
+  <path d="M 70 390 C 80 300 130 270 180 270 C 230 270 280 300 290 390 Z" fill="url(#blazerGrad)" stroke="#0F172A" stroke-width="3.5"/>
+  <!-- Blazer Lapels & White Blouse Collar -->
+  <polygon points="180,270 150,340 180,390 210,340" fill="url(#blouseGrad)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <polygon points="180,340 160,390 200,390" fill="#F8FAFC"/>
+  <!-- Left Lapel -->
+  <path d="M 130 275 L 155 345 L 180 345 L 140 272 Z" fill="#1D4ED8" stroke="#0F172A" stroke-width="2"/>
+  <!-- Right Lapel -->
+  <path d="M 230 275 L 205 345 L 180 345 L 220 272 Z" fill="#1D4ED8" stroke="#0F172A" stroke-width="2"/>
+
+  <!-- Neck -->
+  <rect x="162" y="220" width="36" height="50" rx="8" fill="url(#skinGrad)" stroke="#0F172A" stroke-width="2.5"/>
+
+  <!-- Face Shape -->
+  <path d="M 125 155 C 125 235 150 255 180 255 C 210 255 235 235 235 155 C 235 110 125 110 125 155 Z" fill="url(#skinGrad)" stroke="#0F172A" stroke-width="3.5"/>
+
+  <!-- Cheerful Smile -->
+  <path d="M 166 220 Q 180 232 194 220" stroke="#9A3412" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 169 220 Q 180 228 191 220 Z" fill="#FFFFFF"/>
+
+  <!-- Nose -->
+  <path d="M 178 190 Q 182 202 176 205 Q 183 206 185 203" stroke="#C2410C" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Glasses (Stylish Modern Tortoise / Black Round Frames) -->
+  <g id="glasses" stroke="#0F172A" stroke-width="3.5">
+    <!-- Left Lens Frame -->
+    <rect x="135" y="162" width="38" height="32" rx="14" fill="#FFFFFF" fill-opacity="0.35"/>
+    <!-- Right Lens Frame -->
+    <rect x="187" y="162" width="38" height="32" rx="14" fill="#FFFFFF" fill-opacity="0.35"/>
+    <!-- Bridge -->
+    <path d="M 173 174 Q 180 170 187 174" fill="none"/>
+    <!-- Side Temples -->
+    <line x1="135" y1="172" x2="124" y2="168"/>
+    <line x1="225" y1="172" x2="236" y2="168"/>
+  </g>
+
+  <!-- Big Warm Confident Eyes -->
+  <ellipse cx="154" cy="178" rx="6" ry="7" fill="#0F172A"/>
+  <ellipse cx="206" cy="178" rx="6" ry="7" fill="#0F172A"/>
+  <circle cx="152" cy="176" r="2.2" fill="#FFFFFF"/>
+  <circle cx="204" cy="176" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Eyebrows -->
+  <path d="M 138 155 Q 154 148 168 155" stroke="#0F172A" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 192 155 Q 206 148 222 155" stroke="#0F172A" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- Blush Cheeks -->
+  <circle cx="138" cy="204" r="9" fill="#FB7185" opacity="0.5"/>
+  <circle cx="222" cy="204" r="9" fill="#FB7185" opacity="0.5"/>
+
+  <!-- Hair Cut & Bangs Front -->
+  <path d="M 120 150 C 120 85 240 85 240 150 C 240 120 220 100 180 100 C 140 100 120 125 120 150 Z" fill="url(#hairGrad)"/>
+  <path d="M 120 145 C 135 125 170 120 185 135 C 195 125 225 122 240 145 C 235 115 210 105 180 105 C 145 105 125 120 120 145 Z" fill="url(#hairGrad)"/>
+
+  <!-- Top Ribbon Badge: MBA TOPPER -->
+  <g transform="translate(180, 28)">
+    <rect x="-90" y="-14" width="180" height="28" rx="14" fill="#FEF08A" stroke="#0F172A" stroke-width="2.5"/>
+    <text x="0" y="5" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="middle">★ MBA TOPPER · 96.7%</text>
+  </g>
+</svg>

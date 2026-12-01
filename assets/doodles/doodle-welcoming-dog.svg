@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dogFur" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="dogEar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="collarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="bgAura" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Joyful Sunny Backdrop -->
+  <ellipse cx="170" cy="155" rx="145" ry="130" fill="url(#bgAura)" opacity="0.6"/>
+
+  <!-- Sparkles & Doodle Stars -->
+  <path d="M 45 65 Q 45 77 57 77 Q 45 77 45 89 Q 45 77 33 77 Q 45 77 45 65 Z" fill="#F59E0B"/>
+  <path d="M 290 60 Q 290 72 302 72 Q 290 72 290 84 Q 290 72 278 72 Q 290 72 290 60 Z" fill="#EF4444"/>
+  <circle cx="280" cy="190" r="5" fill="#3B82F6"/>
+  <circle cx="50" cy="180" r="5" fill="#10B981"/>
+
+  <!-- Wagging Tail with Motion Arc Lines -->
+  <g id="dog-tail" class="dog-tail">
+    <path d="M 235 185 C 275 170 305 130 290 100 C 280 85 260 110 245 145 Z" fill="url(#dogEar)" stroke="#78350F" stroke-width="3"/>
+    <!-- Tail Wag Motion Streaks -->
+    <path d="M 285 75 C 298 85 305 98 308 112" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M 270 65 C 288 75 298 90 300 102" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Dog Body (Seated Happily) -->
+  <ellipse cx="170" cy="205" rx="70" ry="60" fill="url(#dogFur)" stroke="#92400E" stroke-width="3.5"/>
+  <ellipse cx="170" cy="215" rx="42" ry="38" fill="#FEF3C7"/>
+
+  <!-- Back Paws -->
+  <ellipse cx="110" cy="245" rx="24" ry="16" fill="url(#dogFur)" stroke="#92400E" stroke-width="3"/>
+  <ellipse cx="230" cy="245" rx="24" ry="16" fill="url(#dogFur)" stroke="#92400E" stroke-width="3"/>
+  <circle cx="102" cy="246" r="3" fill="#92400E"/>
+  <circle cx="110" cy="244" r="3" fill="#92400E"/>
+  <circle cx="118" cy="246" r="3" fill="#92400E"/>
+  <circle cx="222" cy="246" r="3" fill="#92400E"/>
+  <circle cx="230" cy="244" r="3" fill="#92400E"/>
+  <circle cx="238" cy="246" r="3" fill="#92400E"/>
+
+  <!-- Front Paws Resting Cutly -->
+  <ellipse cx="150" cy="240" rx="16" ry="18" fill="#FEF3C7" stroke="#92400E" stroke-width="3"/>
+  <ellipse cx="190" cy="240" rx="16" ry="18" fill="#FEF3C7" stroke="#92400E" stroke-width="3"/>
+
+  <!-- Red Collar with Gold Medallion -->
+  <path d="M 125 152 Q 170 174 215 152" stroke="url(#collarGrad)" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <circle cx="170" cy="172" r="11" fill="#FBBF24" stroke="#92400E" stroke-width="2.5"/>
+  <path d="M 166 172 L 174 172 M 170 168 L 170 176" stroke="#B45309" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Floppy Ears (Behind Head) -->
+  <path d="M 105 105 C 75 105 60 145 75 180 C 85 195 105 180 112 145 Z" fill="url(#dogEar)" stroke="#78350F" stroke-width="3"/>
+  <path d="M 235 105 C 265 105 280 145 265 180 C 255 195 235 180 228 145 Z" fill="url(#dogEar)" stroke="#78350F" stroke-width="3"/>
+
+  <!-- Dog Head -->
+  <circle cx="170" cy="115" r="54" fill="url(#dogFur)" stroke="#92400E" stroke-width="3.5"/>
+
+  <!-- Cheerful Eyes -->
+  <g id="dog-eyes">
+    <ellipse cx="145" cy="106" rx="7.5" ry="9" fill="#1E1B4B"/>
+    <ellipse cx="195" cy="106" rx="7.5" ry="9" fill="#1E1B4B"/>
+    <circle cx="143" cy="103" r="3.2" fill="#FFFFFF"/>
+    <circle cx="193" cy="103" r="3.2" fill="#FFFFFF"/>
+    <!-- Eyebrow spots -->
+    <ellipse cx="143" cy="92" rx="5" ry="3" fill="#D97706"/>
+    <ellipse cx="197" cy="92" rx="5" ry="3" fill="#D97706"/>
+  </g>
+
+  <!-- Big Friendly Snout -->
+  <ellipse cx="170" cy="126" rx="30" ry="22" fill="#FFFBEB" stroke="#92400E" stroke-width="2.5"/>
+  <!-- Shiny Nose -->
+  <path d="M 162 118 Q 170 114 178 118 Q 181 125 170 128 Q 159 125 162 118 Z" fill="#1E1B4B"/>
+  <circle cx="167" cy="119" r="2" fill="#FFFFFF"/>
+  <!-- Open Happy Mouth with Tongue -->
+  <path d="M 170 128 L 170 134 M 160 134 Q 170 142 180 134" stroke="#92400E" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M 164 135 C 164 148 176 148 176 135 Z" fill="#F43F5E" stroke="#92400E" stroke-width="1.5"/>
+
+  <!-- Blush Cheeks -->
+  <circle cx="126" cy="124" r="8" fill="#FDA4AF" opacity="0.6"/>
+  <circle cx="214" cy="124" r="8" fill="#FDA4AF" opacity="0.6"/>
+
+  <!-- Welcome Floating Speech Pill -->
+  <g transform="translate(185, 20)">
+    <rect width="140" height="38" rx="19" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+    <polygon points="20,38 32,38 18,48" fill="#FFFFFF"/>
+    <polyline points="20,38 18,48 32,38" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="70" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="800" fill="#2563EB" text-anchor="middle">Hi! Welcome! 🐾</text>
+  </g>
+</svg>
